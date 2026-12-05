@@ -4,7 +4,7 @@ import com.smartbank.accounts.BankAccount;
 
 public class AccountModifierTest{
     public static void main(String[] args){
-        BankAccount account = new BankAccount("1001", "Maryam Saeed", "Female", 10000, 1234, 0.04);
+        BankAccount account = new BankAccount("1001", "Maryam Saeed", "Female", 10000, 1234, 4);
 
         // Accessing public methods
         System.out.println("Account Summary:");
